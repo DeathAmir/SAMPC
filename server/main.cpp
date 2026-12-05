@@ -320,9 +320,9 @@ int main (int argc, char** argv)
 
 	// Write welcome message.
 	logprintf("");
-	logprintf("SA-MP Dedicated Server");
+	logprintf("iRx-MP Dedicated Server");
 	logprintf("----------------------");
-	logprintf("v" SAMP_VERSION ", (C)2005-2009 SA-MP Team\n");
+	logprintf("v" SAMP_VERSION ", (C) iRx-MP Team\n");
 
 #ifdef _DEBUG
 	logprintf("Debug Build Info:\n   NET_VERSION=%d\n   BUILD_DATE=%s\n   BUILD_TIME=%s\n",
