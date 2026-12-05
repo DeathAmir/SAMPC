@@ -102,7 +102,7 @@ void LaunchMod(PCHAR szPath, PCHAR szCmdLine)
 
 	if (!bResult)
 	{
-		MessageBoxA(NULL, "Initialization failed.\r\nPlease reinstall.", "SA:MP", MB_OK | MB_ICONERROR | MB_HELP);
+		MessageBoxA(NULL, "Initialization failed.\r\nPlease reinstall.", "iRx-MP", MB_OK | MB_ICONERROR | MB_HELP);
 	}
 }
 
