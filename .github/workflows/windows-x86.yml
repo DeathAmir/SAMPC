@@ -55,6 +55,9 @@ jobs:
             if (-not (Test-Path $binary)) { throw "Expected build output missing: $binary" }
             Copy-Item $binary artifacts/
           }
+          Copy-Item 'archive/build/samp.saa' artifacts/
+          Copy-Item 'font/gtaweap3.ttf' artifacts/
+          Copy-Item 'font/sampaux3.ttf' artifacts/
 
       - name: Upload iRx-MP Windows x86
         uses: actions/upload-artifact@v4
