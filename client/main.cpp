@@ -110,7 +110,7 @@ BOOL WINAPI DllMain(HINSTANCE hinstDLL, DWORD fdwReason, LPVOID lpvReserved)
 {
 	if(DLL_PROCESS_ATTACH==fdwReason)
 	{
-		OutputDebugString("SA-MP Process Attached\n");
+		OutputDebugString("iRx-MP Process Attached\n");
 
 		hInstance = hinstDLL;
 		InitSettings();
@@ -145,7 +145,7 @@ BOOL WINAPI DllMain(HINSTANCE hinstDLL, DWORD fdwReason, LPVOID lpvReserved)
 			pGame = new CGame();
 
 			_beginthread(LaunchMonitor,0,NULL);	
-			OutputDebugString("SA:MP Inited\n");			
+			OutputDebugString("iRx-MP Initialized\n");			
 		}
 	}
 	else if(DLL_PROCESS_DETACH==fdwReason)
